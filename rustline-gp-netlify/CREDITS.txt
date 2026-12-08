@@ -1,0 +1,8 @@
+Rustline GP — Third-party asset credits
+
+Vehicle models used in the garage and races:
+"Sports Car 01", "Sedan 01", "SUV 01", "Pickup Truck 01", "Taxi 01", "Hatchback 01", "Race Car 01", "Rally Car 01", "Delivery Van 01", and "Police Car 01" by vinish.dev (https://vinish.dev/free-3d-models/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+The models are included as GLB files under assets/cars/. Materials are recolored for the in-game garage paint options. Wheel rotation and race rendering are implemented by Rustline GP.
+
+Asset pack page: https://vinish.dev/free-3d-models/low-poly-cars/

@@ -1,0 +1,10 @@
+RUSTLINE GP — CURRENT BUILD STATUS
+
+This package includes ten CC BY 4.0 GLB vehicle models, in-game paint recoloring, animated wheel meshes, revised car/road lighting, and soft blended contact shadows. The hard rectangular road patch beneath cars has been removed. These changes have not been checked in a live browser in this edit. Treat shader compilation, shadow appearance, garage interaction, and mobile behavior as pending visual/runtime QA.
+
+Asset inspection completed
+- Included models contain Body and Wheel_FL / Wheel_FR / Wheel_RL / Wheel_RR parts.
+- Model source and attribution are documented in CREDITS.txt; the license is included in assets/cars/LICENSE.txt.
+- GLB data is embedded as an offline fallback so direct local opening does not depend on cross-origin local-file fetch permissions.
+
+Previous-build QA notes do not verify this updated lighting/model/shadow integration.
