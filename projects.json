@@ -1,0 +1,813 @@
+{
+  "gaming": {
+    "name": "Gaming",
+    "desc": "Worlds built to play. Visuals built to engage.",
+    "children": {
+      "slots": {
+        "name": "Slot games",
+        "desc": "Three playable browser experiments.",
+        "children": {
+          "ash": {
+            "name": "Ash Runners",
+            "desc": "Post-apocalyptic slot game. Explore the interface and play the live demo.",
+            "images": [
+              "Screenshot-2026-11-06-210744.png.webp"
+            ],
+            "url": "https://ash-runners.netlify.app/",
+            "cover": "ash-project-cover.png.webp"
+          },
+          "lantern": {
+            "name": "Lantern Loot",
+            "desc": "An East Asian fantasy slot game with a richly illustrated visual direction.",
+            "images": [
+              "Screenshot-2026-11-06-210622.png"
+            ],
+            "url": "https://lantern-loot.netlify.app/",
+            "cover": "lantern-project-cover.png.webp"
+          },
+          "flip": {
+            "name": "FLIP",
+            "desc": "A machine-world slot game with a neon green interface.",
+            "images": [
+              "Screenshot-2026-11-06-210715.png.webp"
+            ],
+            "url": "https://flip-slot.netlify.app/"
+          }
+        }
+      },
+      "visuals": {
+        "name": "Visuals",
+        "desc": "Campaigns, presentations, and exhibition graphics.",
+        "children": {
+          "retention": {
+            "name": "Retention Hub",
+            "desc": "I developed campaign concepts and recurring social media formats for Retention Hub, adapting the visual language for presentations and expo materials.",
+            "images": [
+              "Frame-48095604.png.webp",
+              "Frame-48095593.png.webp",
+              "Frame-48095591.png.webp",
+              "Frame-48095580.png.webp",
+              "Frame-48095597.png.webp",
+              "Frame-48095556-1.png.webp",
+              "Frame-48095602.png.webp",
+              "Slide-16_9---3.png.webp",
+              "Slide-16_9---2.png.webp",
+              "Slide-16_9---4.png.webp",
+              "Frame-1.png.webp",
+              "fghfgh.png.webp",
+              "ghkjghjkghjk.png.webp",
+              "01e0df5a-7850-46bf-8a31-ff4c622343db.jpg"
+            ],
+            "url": null,
+            "cover": "Frame-48095602.png.webp"
+          },
+          "toto": {
+            "name": "TOTO / Digitain",
+            "desc": "Gaming marketing artwork created for TOTO during my time at Digitain.",
+            "images": [
+              "toto-campaign-01.png.webp",
+              "toto-campaign-02.webp",
+              "toto-campaign-03.png.webp",
+              "toto-campaign-04.png.webp",
+              "toto-campaign-05.webp",
+              "toto-campaign-06.png.webp",
+              "toto-campaign-07.png.webp",
+              "toto-campaign-08.png.webp",
+              "toto-campaign-09.webp",
+              "toto-campaign-10.png.webp",
+              "toto-campaign-11.png.webp",
+              "toto-campaign-12.webp",
+              "toto-campaign-13.png.webp",
+              "toto-campaign-14.gif",
+              "toto-campaign-15.png.webp",
+              "toto-campaign-16.png.webp",
+              "photo_2026-06-04_15-30-20.jpg",
+              "1.jpg.webp",
+              "2.jpg",
+              "3.jpg"
+            ],
+            "url": null,
+            "cover": "toto-campaign-01.png.webp"
+          },
+          "ice": {
+            "name": "ICE London & Barcelona",
+            "desc": "Booth photography, banner artwork, a back wall screen, and A5 print designs from the ICE London and Barcelona project.",
+            "images": [
+              "photo_2025-05-22_12-09-07-(2).jpg",
+              "photo_2025-05-22_12-09-07.jpg",
+              "ice-sportsbook-banner.png.webp",
+              "ice-back-wall-screen.png.webp",
+              "ice-a5-1.png",
+              "ice-a5-2.png"
+            ],
+            "url": null,
+            "cover": "ice-sportsbook-banner.png.webp"
+          },
+          "betmakers": {
+            "name": "BETMAKERS — Presentation",
+            "desc": "Presentation design · 20 pages",
+            "cover": "presentation-193699981-cover.webp",
+            "images": [
+              "presentation-193699981-01.webp",
+              "presentation-193699981-02.webp",
+              "presentation-193699981-03.webp",
+              "presentation-193699981-04.webp",
+              "presentation-193699981-05.webp",
+              "presentation-193699981-06.webp",
+              "presentation-193699981-07.webp",
+              "presentation-193699981-08.webp",
+              "presentation-193699981-09.webp",
+              "presentation-193699981-10.webp",
+              "presentation-193699981-11.webp",
+              "presentation-193699981-12.webp",
+              "presentation-193699981-13.webp",
+              "presentation-193699981-14.webp",
+              "presentation-193699981-15.webp",
+              "presentation-193699981-16.webp",
+              "presentation-193699981-17.webp",
+              "presentation-193699981-18.webp",
+              "presentation-193699981-19.webp",
+              "presentation-193699981-20.webp"
+            ],
+            "url": "https://www.behance.net/gallery/193699981/PRESENTATION-DESIGN-BETMAKERS",
+            "fullArtwork": true
+          },
+          "igtrm-presentation-01": {
+            "name": "IGTRM — Presentation 01",
+            "desc": "Part of my concept and format development for IGTRM. This presentation carries the sportsbook message into a slide format alongside the social and exhibition work.",
+            "cover": "presentation-187080071-cover.webp",
+            "images": [
+              "presentation-187080071-01.webp",
+              "presentation-187080071-02.webp",
+              "presentation-187080071-03.webp",
+              "presentation-187080071-04.webp",
+              "presentation-187080071-05.webp",
+              "presentation-187080071-06.webp",
+              "presentation-187080071-07.webp",
+              "presentation-187080071-08.webp",
+              "presentation-187080071-09.webp",
+              "presentation-187080071-10.webp",
+              "presentation-187080071-11.webp",
+              "presentation-187080071-12.webp"
+            ],
+            "url": "https://www.behance.net/gallery/187080071/Presentation-Design-IGTRM",
+            "fullArtwork": true
+          },
+          "igtrm-presentation-02": {
+            "name": "IGTRM — Presentation 02",
+            "desc": "Part of my concept and format development for IGTRM. This presentation carries the sportsbook message into a slide format alongside the social and exhibition work.",
+            "cover": "presentation-193693753-cover.webp",
+            "images": [
+              "presentation-193693753-01.webp",
+              "presentation-193693753-02.webp",
+              "presentation-193693753-03.webp",
+              "presentation-193693753-04.webp",
+              "presentation-193693753-05.webp",
+              "presentation-193693753-06.webp",
+              "presentation-193693753-07.webp",
+              "presentation-193693753-08.webp",
+              "presentation-193693753-09.webp",
+              "presentation-193693753-10.webp",
+              "presentation-193693753-11.webp",
+              "presentation-193693753-12.webp",
+              "presentation-193693753-13.webp"
+            ],
+            "url": "https://www.behance.net/gallery/193693753/Presentation-Design-IGTRM",
+            "fullArtwork": true
+          }
+        }
+      },
+      "action": {
+        "name": "Action Games",
+        "desc": "Race the circuits of Rustline GP or explore City of Ash on foot.",
+        "children": {
+          "rustline": {
+            "name": "Rustline GP",
+            "desc": "A browser racing game. I shaped the handling, camera and track layouts, then refined the touch controls so players can steer with either side of the screen.",
+            "cover": "../rustline-gp-netlify/menu.webp",
+            "url": "https://rustline-gp.netlify.app/",
+            "embed": "rustline-gp-netlify/index.html"
+          },
+          "city-of-ash": {
+            "name": "The City of Ash flash game",
+            "desc": "Explore, jump and fight through a city of ash. Click the game, then press R to start. A / D to move; W / Space to jump; J / K / L to attack.",
+            "cover": "city-of-ash-gameplay.webp",
+            "images": [
+              "city-of-ash-gameplay.webp"
+            ],
+            "url": "https://the-city-of-ash.netlify.app/"
+          }
+        }
+      }
+    }
+  },
+  "visual": {
+    "name": "Visual",
+    "desc": "Stories that live across images, identities, and spaces.",
+    "children": {
+      "exhibition": {
+        "name": "Exhibition",
+        "desc": "Design in a physical setting.",
+        "children": {
+          "milan": {
+            "name": "Milan exhibition",
+            "desc": "Photographs documenting my exhibition in Milan.",
+            "images": [
+              "2Z2A8648.JPG",
+              "2Z2A8653.JPG.webp",
+              "2Z2A8682.JPG.webp",
+              "2Z2A8684.JPG.webp",
+              "2Z2A8686.JPG.webp",
+              "2Z2A8722.JPG.webp",
+              "2Z2A8725.JPG.webp",
+              "2Z2A8739.JPG.webp",
+              "2Z2A8751.JPG.webp",
+              "2Z2A8755.JPG.webp",
+              "2Z2A8770.JPG.webp",
+              "2Z2A8808.JPG.webp",
+              "2Z2A8821.JPG.webp",
+              "2Z2A8874.JPG.webp"
+            ],
+            "url": null
+          }
+        }
+      },
+      "design": {
+        "name": "Visual",
+        "desc": "Culture, fashion, and visual communication.",
+        "children": {
+          "poster-3d": {
+            "name": "Poster — 3D Modeling & Rendering",
+            "desc": "Poster design and 3D rendering.",
+            "url": "https://www.behance.net/gallery/175283501/POSTER-3D-MODELING-RENDERING",
+            "images": [
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/c97a0c175283501.64b0b9a461f8e.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/be97e2175283501.64b0b9a462bf1.jpg"
+            ]
+          },
+          "wwcf": {
+            "name": "History Channel WWCF",
+            "desc": "Where We Came From · History videos, Shorts, and social posts.",
+            "cover": "wwcf-cover.jpg",
+            "media": {
+              "links": [
+                {
+                  "title": "Open YouTube channel",
+                  "url": "https://www.youtube.com/@WhereWeCameFrom"
+                },
+                {
+                  "title": "Open Instagram profile",
+                  "url": "https://www.instagram.com/historywwcf/"
+                }
+              ],
+              "shorts": [
+                {
+                  "id": "afKP_2tbAcU",
+                  "title": "Idi Amin's Ruthless Rule EXPOSED Africa's Most Feared Dictator",
+                  "url": "https://www.youtube.com/shorts/afKP_2tbAcU",
+                  "cover": "wwcf-yt-afKP_2tbAcU.webp",
+                  "start": 0
+                },
+                {
+                  "id": "K-CcAR3kBM4",
+                  "title": "The Lost Roman Legion That VANISHED Into Thin Air!",
+                  "url": "https://www.youtube.com/shorts/K-CcAR3kBM4",
+                  "cover": "wwcf-yt-K-CcAR3kBM4.webp",
+                  "start": 0
+                },
+                {
+                  "id": "xKIbKUTeQ0w",
+                  "title": "How the Railroad Destroyed an Entire Era #history #wildwest #facts",
+                  "url": "https://www.youtube.com/shorts/xKIbKUTeQ0w",
+                  "cover": "wwcf-yt-xKIbKUTeQ0w.webp",
+                  "start": 0
+                }
+              ],
+              "films": [
+                {
+                  "id": "Sza1to0gOt0",
+                  "title": "The Hidden World of Byzantine Aristocrats and Their MASSIVE Wealth",
+                  "url": "https://www.youtube.com/watch?v=Sza1to0gOt0&t=103s",
+                  "cover": "wwcf-yt-Sza1to0gOt0.webp",
+                  "start": 103
+                },
+                {
+                  "id": "MNNlIiFara8",
+                  "title": "Why Did The Sun Never Set On This Mighty Empire?",
+                  "url": "https://www.youtube.com/watch?v=MNNlIiFara8",
+                  "cover": "wwcf-yt-MNNlIiFara8.webp",
+                  "start": 0
+                },
+                {
+                  "id": "9A_ZKHPGPhg",
+                  "title": "Assyrian Empire Explained | King Ashurbanipal’s Legacy",
+                  "url": "https://www.youtube.com/watch?v=9A_ZKHPGPhg&t=12s",
+                  "cover": "wwcf-yt-9A_ZKHPGPhg.webp",
+                  "start": 12
+                }
+              ],
+              "posts": [
+                {
+                  "url": "https://www.instagram.com/p/DcwM5FQOfb4/",
+                  "cover": "wwcf-ig-DcwM5FQOfb4.webp"
+                },
+                {
+                  "url": "https://www.instagram.com/p/DcwL_lrujr6/",
+                  "cover": "wwcf-ig-DcwL_lrujr6.webp"
+                },
+                {
+                  "url": "https://www.instagram.com/p/DcwMlqdOBx5/",
+                  "cover": "wwcf-ig-DcwMlqdOBx5.webp"
+                },
+                {
+                  "url": "https://www.instagram.com/p/DctEiGbgET5/",
+                  "cover": "wwcf-ig-DctEiGbgET5.webp"
+                },
+                {
+                  "url": "https://www.instagram.com/p/Dcn7GETyc5Z/",
+                  "cover": "wwcf-ig-Dcn7GETyc5Z.webp"
+                },
+                {
+                  "url": "https://www.instagram.com/p/Dcn7zimA4Ba/",
+                  "cover": "wwcf-ig-Dcn7zimA4Ba.webp"
+                },
+                {
+                  "url": "https://www.instagram.com/p/Dcblz9_uRYL/",
+                  "cover": "wwcf-ig-Dcblz9_uRYL.webp"
+                },
+                {
+                  "url": "https://www.instagram.com/p/DcOx7EWuca_/",
+                  "cover": "wwcf-ig-DcOx7EWuca_.webp"
+                },
+                {
+                  "url": "https://www.instagram.com/p/DcTKaxEOlQe/",
+                  "cover": "wwcf-ig-DcTKaxEOlQe.webp"
+                },
+                {
+                  "url": "https://www.instagram.com/p/DcLBSQPuTov/",
+                  "cover": "wwcf-ig-DcLBSQPuTov.webp"
+                }
+              ]
+            },
+            "banner": "wwcf-banner.jpg"
+          },
+          "together": {
+            "name": "Together — 3D Poster & Animation",
+            "desc": "Poster design and 3D rendering.",
+            "url": "https://www.behance.net/gallery/175810689/POSTER-TOGETHER-3D-RENDER-Animation",
+            "images": [
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3991aa175810689.64b9b15b0f98e.png"
+            ]
+          },
+          "khaghamar": {
+            "name": "Տոտո - Խաղամառ",
+            "desc": "Three Totogaming campaign visuals combining Armenian typography, summer destinations, and gaming imagery.",
+            "images": [
+              "1.jpg.webp",
+              "2.jpg",
+              "3.jpg"
+            ],
+            "url": null
+          },
+          "toto": {
+            "name": "TOTO / Digitain",
+            "desc": "Gaming marketing artwork created for TOTO during my time at Digitain.",
+            "images": [
+              "toto-campaign-01.png.webp",
+              "toto-campaign-02.webp",
+              "toto-campaign-03.png.webp",
+              "toto-campaign-04.png.webp",
+              "toto-campaign-05.webp",
+              "toto-campaign-06.png.webp",
+              "toto-campaign-07.png.webp",
+              "toto-campaign-08.png.webp",
+              "toto-campaign-09.webp",
+              "toto-campaign-10.png.webp",
+              "toto-campaign-11.png.webp",
+              "toto-campaign-12.webp",
+              "toto-campaign-13.png.webp",
+              "toto-campaign-14.gif",
+              "toto-campaign-15.png.webp",
+              "toto-campaign-16.png.webp",
+              "photo_2026-06-04_15-30-20.jpg",
+              "1.jpg.webp",
+              "2.jpg",
+              "3.jpg"
+            ],
+            "url": null,
+            "cover": "toto-campaign-01.png.webp"
+          },
+          "retention": {
+            "name": "Retention Hub",
+            "desc": "I developed campaign concepts and recurring social media formats for Retention Hub, adapting the visual language for presentations and expo materials.",
+            "images": [
+              "Frame-48095604.png.webp",
+              "Frame-48095593.png.webp",
+              "Frame-48095591.png.webp",
+              "Frame-48095580.png.webp",
+              "Frame-48095597.png.webp",
+              "Frame-48095556-1.png.webp",
+              "Frame-48095602.png.webp",
+              "Slide-16_9---3.png.webp",
+              "Slide-16_9---2.png.webp",
+              "Slide-16_9---4.png.webp",
+              "Frame-1.png.webp",
+              "fghfgh.png.webp",
+              "ghkjghjkghjk.png.webp",
+              "01e0df5a-7850-46bf-8a31-ff4c622343db.jpg"
+            ],
+            "url": null,
+            "cover": "Frame-48095602.png.webp"
+          },
+          "betmakers": {
+            "name": "BETMAKERS — Presentation",
+            "desc": "Presentation design · 20 pages",
+            "cover": "presentation-193699981-cover.webp",
+            "images": [
+              "presentation-193699981-01.webp",
+              "presentation-193699981-02.webp",
+              "presentation-193699981-03.webp",
+              "presentation-193699981-04.webp",
+              "presentation-193699981-05.webp",
+              "presentation-193699981-06.webp",
+              "presentation-193699981-07.webp",
+              "presentation-193699981-08.webp",
+              "presentation-193699981-09.webp",
+              "presentation-193699981-10.webp",
+              "presentation-193699981-11.webp",
+              "presentation-193699981-12.webp",
+              "presentation-193699981-13.webp",
+              "presentation-193699981-14.webp",
+              "presentation-193699981-15.webp",
+              "presentation-193699981-16.webp",
+              "presentation-193699981-17.webp",
+              "presentation-193699981-18.webp",
+              "presentation-193699981-19.webp",
+              "presentation-193699981-20.webp"
+            ],
+            "url": "https://www.behance.net/gallery/193699981/PRESENTATION-DESIGN-BETMAKERS",
+            "fullArtwork": true
+          },
+          "igtrm-presentation-01": {
+            "name": "IGTRM — Presentation 01",
+            "desc": "Part of my concept and format development for IGTRM. This presentation carries the sportsbook message into a slide format alongside the social and exhibition work.",
+            "cover": "presentation-187080071-cover.webp",
+            "images": [
+              "presentation-187080071-01.webp",
+              "presentation-187080071-02.webp",
+              "presentation-187080071-03.webp",
+              "presentation-187080071-04.webp",
+              "presentation-187080071-05.webp",
+              "presentation-187080071-06.webp",
+              "presentation-187080071-07.webp",
+              "presentation-187080071-08.webp",
+              "presentation-187080071-09.webp",
+              "presentation-187080071-10.webp",
+              "presentation-187080071-11.webp",
+              "presentation-187080071-12.webp"
+            ],
+            "url": "https://www.behance.net/gallery/187080071/Presentation-Design-IGTRM",
+            "fullArtwork": true
+          },
+          "igtrm-presentation-02": {
+            "name": "IGTRM — Presentation 02",
+            "desc": "Part of my concept and format development for IGTRM. This presentation carries the sportsbook message into a slide format alongside the social and exhibition work.",
+            "cover": "presentation-193693753-cover.webp",
+            "images": [
+              "presentation-193693753-01.webp",
+              "presentation-193693753-02.webp",
+              "presentation-193693753-03.webp",
+              "presentation-193693753-04.webp",
+              "presentation-193693753-05.webp",
+              "presentation-193693753-06.webp",
+              "presentation-193693753-07.webp",
+              "presentation-193693753-08.webp",
+              "presentation-193693753-09.webp",
+              "presentation-193693753-10.webp",
+              "presentation-193693753-11.webp",
+              "presentation-193693753-12.webp",
+              "presentation-193693753-13.webp"
+            ],
+            "url": "https://www.behance.net/gallery/193693753/Presentation-Design-IGTRM",
+            "fullArtwork": true
+          },
+          "ice": {
+            "name": "ICE London & Barcelona",
+            "desc": "Booth photography, banner artwork, a back wall screen, and A5 print designs from the ICE London and Barcelona project.",
+            "images": [
+              "photo_2025-05-22_12-09-07-(2).jpg",
+              "photo_2025-05-22_12-09-07.jpg",
+              "ice-sportsbook-banner.png.webp",
+              "ice-back-wall-screen.png.webp",
+              "ice-a5-1.png",
+              "ice-a5-2.png"
+            ],
+            "url": null,
+            "cover": "ice-sportsbook-banner.png.webp"
+          },
+          "versace": {
+            "name": "Versace exhibition",
+            "desc": "Private Preview — The Genius of Gianni Versace Alive.",
+            "images": [
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/027fc5173591211.6654471380354.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/d04189173591211.665447137fe10.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/a265c8173591211.66544541cf18a.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/285fce173591211.66544541cf70a.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/eeb715173591211.6492da787f36f.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/552809173591211.6492da787d258.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/0202e3173591211.6602d088421d1.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/55bd8c173591211.6492da787c548.png"
+            ],
+            "url": "https://www.behance.net/gallery/173591211/Private-Preview-The-Genius-of-Gianni-Versace-Alive",
+            "cover": "versace-exhibition-cover.png.webp"
+          },
+          "kazimir": {
+            "name": "Kazimir Malevich — Art Like an Utop(y)",
+            "desc": "Exhibition design project.",
+            "images": [
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/aad5da174228399.649e3375a60a8.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/18b701174228399.649e3375b1bde.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/7d0e2a174228399.649e3375a0a9f.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/8998e4174228399.649e3375ae264.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/2ba146174228399.649e3375ba9d2.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ecb009174228399.649e3375a6e84.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/dc9be3174228399.649e3375bc5b9.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b9128a174228399.649e3375ad35b.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/73d143174228399.649e3375b6245.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/07aaeb174228399.649e3375a1980.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/62565f174228399.649e3375a3576.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/5b0e53174228399.649e3375c3824.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/18b090174228399.649e3375b3852.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/85ed58174228399.649e3375a99c4.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/15d8c3174228399.649e3375b705c.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/dbff95174228399.649e3375aa833.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b848cd174228399.649e3375a277f.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e7d45d174228399.649e3375bb7c0.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/5f7863174228399.649e3375a442d.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/bec361174228399.649e3375a7d24.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/875fb9174228399.649e3375ac41e.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/56efba174228399.649e3375ab5eb.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/53d8ff174228399.649e3375a8b03.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6ff44f174228399.649e3375af12b.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/64a5e0174228399.649e3375b4613.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/8c1b9b174228399.649e3375a51e1.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/5e4b89174228399.649e3375b53bd.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/26d3ef174228399.649e3375b0dfe.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/8907db174228399.649e3375affe8.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/25788f174228399.649e3375bd382.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3aab42174228399.649e3375b298d.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/1cc154174228399.649e3375b7e23.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/29086a174228399.649e3375c2985.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/a1d780174228399.649e3375bf099.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6d044e174228399.649e3375c1bd5.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/bce439174228399.649e3375b8c05.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/106d86174228399.649e3375b9ae1.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e6dec3174228399.649e3375c54cd.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/084abc174228399.649e3375bff46.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6f69e0174228399.649e3375c0dd8.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b91904174228399.649e3375be20e.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/478a76174228399.649e3375cc57d.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/2918e9174228399.649e3375c4633.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/2b0737174228399.649e3375c7147.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/a174f2174228399.649e3375cd351.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6c1481174228399.649e3375c637e.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/25feb2174228399.649e3375c7efe.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ab43e7174228399.649e3375cff96.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/228e71174228399.649e3375cb6ed.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/bf28fa174228399.649e3375ce2cd.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/baf61b174228399.649e3375c8cf9.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/a46e6a174228399.649e3375d0e0a.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/9f17c0174228399.649e3375c9a92.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/c10498174228399.649e3375ca905.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ce9adb174228399.649e3375cf0ce.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e39ac6174228399.649e3375d1cd5.jpg"
+            ],
+            "url": "https://www.behance.net/gallery/174228399/KAZIMIR-MALEVICH-ART-LIKE-AN-UTOPY-EXHIBIT-DESIGN"
+          },
+          "death-of-beauty": {
+            "name": "The Death of Beauty",
+            "desc": "Poster design and 3D rendering.",
+            "url": "https://www.behance.net/gallery/175383607/3D-RENDERING-THE-DEATH-OF-BEAUTY-POSTER-3D",
+            "images": [
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/073466175383607.64b2a25eb0e63.png"
+            ]
+          },
+          "armenia": {
+            "name": "Armenia – Italy",
+            "desc": "Textile Alliance graphic design project.",
+            "images": [
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3366d9173589701.6492d91a7beb5.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/a60c28173589701.6492d60d8b557.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/3eee6f173589701.6492d60d8e062.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/0232f8173589701.6492d8782494f.png"
+            ],
+            "url": "https://www.behance.net/gallery/173589701/Armenia-Italy-Textile-Alliance-Graphic-Design"
+          },
+          "paths": {
+            "name": "PATHS — Urban Visual Art",
+            "desc": "An urban visual art project and call to action.",
+            "images": [
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/99296e174225431.649e1b410be86.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/8613dc174225431.649e1b41147c0.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6f06a7174225431.649e1b4112232.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/4fd680174225431.649e1b411b38f.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400/fd90b9174225431.649e1b410cc23.gif",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f88ea6174225431.649e1b4110ef6.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/2c005c174225431.649e1b4117741.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/44edae174225431.649e1b411cf3a.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/4abd8c174225431.649e1b4118632.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ac52ae174225431.649e1b411fa51.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b27085174225431.649e1b411a455.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/13c7ea174225431.649e1b4116860.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/578659174225431.649e1b411eb29.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/1d75bb174225431.649e1b411dda0.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/137ece174225431.649e1b411c0ce.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/058d23174225431.649e1b410dce8.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e0c153174225431.649e1b4115990.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/96b14e174225431.649e1b4113827.jpg",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400/31f2fb174225431.649e1b410fdf0.gif",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/4b2951174225431.649e1b41195eb.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/533e30174225431.649e1b410edaf.png"
+            ],
+            "url": "https://www.behance.net/gallery/174225431/PATHS-URBAN-VISUAL-ART-CALL-TO-ACTION"
+          }
+        }
+      },
+      "web": {
+        "name": "Web",
+        "desc": "Web experiences and interface concepts.",
+        "children": {
+          "gatto": {
+            "name": "Gatto Design School — website concept",
+            "desc": "UI/UX and website concept design.",
+            "images": [
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/dffd2f173966637.6499ab778fda0.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/53c31f173966637.6499ab77940e3.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/670d70173966637.6499ab7794c46.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/48ca35173966637.6499ab7791bb3.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/62c7bf173966637.6499ab77967b0.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/752ec0173966637.6499ab779732a.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3c5a8a173966637.6499ab7790c7d.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f9352f173966637.6499ab779281c.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/137f7e173966637.6499ab7795860.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/9fd419173966637.6499ab77933b6.png"
+            ],
+            "url": "https://www.behance.net/gallery/173966637/UIUX-GATTO-DESIGN-SCHOOL-WEBSITE-CONCEPT-DESIGN",
+            "cover": "web-gatto-cover.png"
+          },
+          "beaut": {
+            "name": "Beaut Concept — web design concept",
+            "desc": "Website design concept.",
+            "images": [
+              "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/cf3031197989121.6639f62c86a03.png",
+              "https://mir-s3-cdn-cf.behance.net/project_modules/disp_webp/2c477f197989121.6639f84bbbbd1.png"
+            ],
+            "url": "https://www.behance.net/gallery/197989121/Web-Design-concept-for-Beaut-Concept",
+            "cover": "web-beaut-cover.png"
+          },
+          "codemotive": {
+            "name": "Code//Motive",
+            "desc": "An interactive coding learning platform concept.",
+            "images": [],
+            "url": "https://code-motive.netlify.app/",
+            "cover": "web-codemotive-cover.png"
+          },
+          "highgaming": {
+            "name": "HighGaming — landing page",
+            "desc": "Website design concept for HighGaming.",
+            "url": "https://www.behance.net/gallery/210965959/HighGaming-Landing-Page-Web-Design",
+            "cover": "web-highgaming-cover.webp",
+            "images": [
+              "web-highgaming-1.webp"
+            ],
+            "fullArtwork": true,
+            "prototype": {
+              "embed": "https://embed.figma.com/proto/Ttr0eEGxwNa14urAQR4CzM/UI-UX?node-id=2102-60&node-type=frame&scaling=scale-down-width&content-scaling=fixed&page-id=73%3A252&embed-host=share",
+              "url": "https://www.figma.com/proto/Ttr0eEGxwNa14urAQR4CzM/UI-UX?node-id=2102-60&node-type=frame&scaling=scale-down-width&content-scaling=fixed&page-id=73%3A252"
+            }
+          },
+          "tomsarkgham": {
+            "name": "Tomsarkgh.am — website redesign",
+            "desc": "UI/UX redesign concept for Tomsarkgh.am.",
+            "url": "https://www.behance.net/gallery/193691899/UIUX-Tomsarkgham-Website-Redesign-Concept",
+            "cover": "web-tomsarkgham-cover.webp",
+            "images": [
+              "web-tomsarkgham-1.webp"
+            ],
+            "fullArtwork": true
+          },
+          "focus-fusion": {
+            "name": "Focus Fusion — time management app",
+            "desc": "UI/UX concept for a time management app.",
+            "url": "https://www.behance.net/gallery/184427343/UIUX-TIME-MANAGEMENT-APP-FOCUS-FUSION",
+            "cover": "web-focus-fusion-1.webp",
+            "images": [
+              "web-focus-fusion-1.webp",
+              "web-focus-fusion-2.webp",
+              "web-focus-fusion-3.webp",
+              "web-focus-fusion-4.webp",
+              "web-focus-fusion-5.webp",
+              "web-focus-fusion-6.webp",
+              "web-focus-fusion-7.webp",
+              "web-focus-fusion-8.webp",
+              "web-focus-fusion-9.webp",
+              "web-focus-fusion-10.webp",
+              "web-focus-fusion-11.webp",
+              "web-focus-fusion-12.webp"
+            ],
+            "fullArtwork": true
+          }
+        }
+      }
+    }
+  },
+  "industrial": {
+    "name": "Industrial",
+    "desc": "Ideas given dimension. Objects with a point of view.",
+    "children": {
+      "kodama": {
+        "name": "Kodama — 3D printed lighting",
+        "desc": "Lighting design explored through 3D printing.",
+        "images": [
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/4a4a12173595405.6492e6b86422f.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/353b85173595405.6492e6b867410.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/9fa0f1173595405.6492e6b868816.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/fc09d1173595405.6492e6b86605c.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/bb1b7a173595405.6492e6b8650e5.png",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/f4fbe8173595405.6492e6b863259.png"
+        ],
+        "url": "https://www.behance.net/gallery/173595405/Lighting-Design-3D-Print-Kodama",
+        "cover": "kodama-project-cover.png"
+      },
+      "hanger": {
+        "name": "Hanger 19 — 3D printing",
+        "desc": "A hanger concept developed for 3D printing.",
+        "images": [
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/d7e4e7173594273.6492e36fe2766.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/a14aa0173594273.6492e36fe1892.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/5288cf173594273.6492e36fe07c4.jpg"
+        ],
+        "url": "https://www.behance.net/gallery/173594273/3D-Printing-Hanger-19",
+        "cover": "hanger-project-cover.png"
+      },
+      "railly": {
+        "name": "Railly — furniture design",
+        "desc": "Furniture design developed as a complete Behance project.",
+        "images": [
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b3d159173594063.6492e2d4248f3.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/4ba856173594063.6492e2d429014.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/cb7049173594063.6492e2d425736.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/bc1684173594063.6492e2d42722d.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/be7b5d173594063.6492e2d4264c9.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/c66a82173594063.6492e2d42822d.jpg"
+        ],
+        "url": "https://www.behance.net/gallery/173594063/Furniture-Design-Railly",
+        "cover": "railly-project-cover.png"
+      },
+      "c10h2": {
+        "name": "C10H2 — lighting design",
+        "desc": "A lighting design project presented as a full Behance preview.",
+        "images": [
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/cb580d173593673.6492e1da8573d.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/8925a3173593673.6492e1da8290b.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/d607b9173593673.6492e1da8473f.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/08ddfc173593673.6492e1da83949.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/10affd173593673.6492e1da81386.jpg"
+        ],
+        "url": "https://www.behance.net/gallery/173593673/Lighting-Design-C10H2",
+        "cover": "c10h2-project-cover.png"
+      },
+      "sanpellegrino": {
+        "name": "San Pellegrino — luxury packaging concept",
+        "desc": "A luxury packaging design concept.",
+        "images": [
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/390759174341835.64a0a610534c9.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/ae9fac174341835.64a0a6105b7d2.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/feedc5174341835.64a0a6105d7d1.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/ff41b0174341835.64a0a61055376.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/14cf3a174341835.64a0a6105a0e6.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/6ab4b2174341835.64a0a61058fd4.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/2e3c20174341835.64a0a6105c7be.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/a4f029174341835.64a0a610563ed.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/452051174341835.64a0a61057439.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/cf4533174341835.64a0a61054586.jpg",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/32e663174341835.64a0a6105826d.jpg"
+        ],
+        "url": "https://www.behance.net/gallery/174341835/San-Pellegrino-Luxury-Packaging-Design-Concept"
+      },
+      "jewelry-moodboard": {
+        "name": "Jewelry Brand Moodboard",
+        "desc": "Art direction and visual references for a jewelry brand.",
+        "url": "https://www.behance.net/gallery/225317211/Jewelry-brand-Moodboard",
+        "images": [
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b44c37225317211.681b204f37dd2.png",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/149e55225317211.681b204f38d15.png",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/fd494f225317211.681b204f39b02.png",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/662fca225317211.681b204f3953d.png",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b5f9ee225317211.681b204f3844c.png",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/dd0a1a225317211.681b204f3a473.png"
+        ]
+      }
+    }
+  }
+}
